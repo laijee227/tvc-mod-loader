@@ -25,3 +25,7 @@ This is an experimental, unsigned alpha. Use at your own risk, keep backups and 
 Unofficial companion to [TvC Stars by ilesraider](https://github.com/kensaiken/TvC-Stars). Not affiliated with or endorsed by its creator, Capcom, Tatsunoko Production or Nintendo. No game files or TvC Stars runtime are distributed.
 
 Earlier private builds used artwork obtained from [SteamDB](https://steamdb.info/). Credit belongs to the original artist and applicable rights holders. That artwork is not included in the public build because redistribution permission has not been verified.
+
+## Build and package
+
+Run build-windows.ps1, then run the virtual environment's Python with package-windows.py. The build and packaging scripts validate the executables and source archive.
