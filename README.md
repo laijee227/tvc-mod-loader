@@ -29,3 +29,7 @@ Earlier private builds used artwork obtained from [SteamDB](https://steamdb.info
 ## Build and package
 
 Run build-windows.ps1, then run the virtual environment's Python with package-windows.py. The build and packaging scripts validate the executables and source archive.
+
+## Licence
+
+The original mod loader source is offered under the Zero-Clause BSD (0BSD) licence. No attribution is required. Third-party dependencies, game assets and trademarks are not covered by that licence.
