@@ -6,6 +6,10 @@ This is AI slop — a vibe-coded hobby project. I'm not claiming to be a program
 
 I'll keep updating it until somebody comes up with something better.
 
+## Official project repository
+
+This is the canonical public repository for TvC Mod Loader, its public source, documentation and validated releases.
+
 ## What it does
 
 - Browse, download and import mods from [GameBanana](https://gamebanana.com/games/9832).
